@@ -414,7 +414,6 @@ int messageBox(uint16_t owner, const std::string& text, const std::string& capti
             }
         }
         if (msg == WM_PAINT && icon) {
-            extern void defaultPaint(Wnd*);
             defaultPaint(w);
             Rect r = Rect(w->cr.l + 12, w->cr.t + 10, w->cr.l + 44, w->cr.t + 42);
             Region vis = visibleRegion(w, true);

@@ -378,6 +378,7 @@ bool getMessage(Msg& m, bool remove, bool wait, uint16_t hwndFilter = 0, uint32_
 uint32_t dispatchMessage(const Msg& m);
 void translateMessage(const Msg& m);
 void pumpHost(int waitMs);
+void defaultPaint(Wnd* w);  // DefWindowProc's WM_PAINT
 void collectHostEvents();  // safe between guest instructions: queues host input for the next pumpHost
 void present(bool force = false);
 void composeFrame(std::vector<uint32_t>& argb);

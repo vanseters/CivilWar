@@ -1077,7 +1077,6 @@ uint32_t defDlgProc(Wnd* w, uint32_t msg, uint32_t wp, uint32_t lp) {
             if (w->dlgFocusSave && wndGet(w->dlgFocusSave)) setFocus(w->dlgFocusSave);
             return 0;
         case WM_PAINT: {
-            extern void defaultPaint(Wnd*);
             defaultPaint(w);
             return 0;
         }
