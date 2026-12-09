@@ -1,0 +1,27 @@
+# build output
+build/
+cmake-build-*/
+.vs/
+.vscode/
+.DS_Store
+
+# never commit game files or disc images
+*.iso
+*.ISO
+*.bin
+*.BIN
+*.cue
+*.CUE
+*.SMK
+*.smk
+*.LBM
+*.lbm
+*.SAV
+*.sav
+*.HLP
+*.hlp
+BOBBYLEE.EXE
+LANGUAGE.DLL
+SMACKW32.DLL
+WAIL32.DLL
+civilwar-data/
